@@ -1,4 +1,4 @@
-# malserv Test Results
+# BadTest Results
 
 Tested against `badtests.py` on port 60666 using **curl 8.5.0**, **urllib.request**, **http.client**, **requests**, and **aiohttp**.
 
