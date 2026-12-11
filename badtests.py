@@ -912,6 +912,9 @@ document.querySelector('text:last-of-type').textContent = 'JS EXECUTED SUCCESSFU
         except:
             pass
 
+    def log_request(self, *a):
+        pass
+
     def log_message(self, fmt, *a):
         print(f'\033[90m{self.address_string()}\033[0m {fmt % a}')
 
